@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "640666970186",
+    "project_id": "artesanias26",
+    "storage_bucket": "artesanias26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640666970186:android:af84da028213b5d5a5deb3",
+        "android_client_info": {
+          "package_name": "com.example.artesanias_andinas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "640666970186-csh5sgnviu3jidbhsfgm4k9r6qkoe6r5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.artesanias_andinas",
+            "certificate_hash": "21771a0e1f152bc0077ef3f80a5527a32f426763"
+          }
+        },
+        {
+          "client_id": "640666970186-7m376leu239bb4sof78b9dju2jflccsc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7ofDFTOBdkiS47uJTbGCmJO0Iq485Q1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "640666970186-7m376leu239bb4sof78b9dju2jflccsc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "640666970186-i3ceqb1vbt8fl6b774fp3rth7unq42bu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.artesaniasAndinas"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
